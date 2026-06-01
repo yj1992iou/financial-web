@@ -1,0 +1,35 @@
+
+.vab-nav{
+    background: #409EFF!important;
+    color: #fff;
+    .user-name,.el-icon-full-screen,.el-icon-refresh-right{
+        color: #fff;
+    }
+}
+.vab-theme-green-white .vab-layout-vertical .vab-side-bar, .vab-theme-green-white .vab-layout-vertical .comprehensive-bar-container, .vab-theme-green-white .vab-layout-horizontal .vab-side-bar, .vab-theme-green-white .vab-layout-horizontal .comprehensive-bar-container, .vab-theme-green-white .vab-layout-comprehensive .vab-side-bar, .vab-theme-green-white .vab-layout-comprehensive .comprehensive-bar-container, .vab-theme-green-white .vab-layout-common .vab-side-bar, .vab-theme-green-white .vab-layout-common .comprehensive-bar-container, .vab-theme-green-white .vab-layout-float .vab-side-bar, .vab-theme-green-white .vab-layout-float .comprehensive-bar-container{
+    background: #263238!important;
+}
+.vab-theme-green-white .vab-layout-vertical .vab-side-bar .el-menu-item.is-active, .vab-theme-green-white .vab-layout-vertical .comprehensive-bar-container .el-menu-item.is-active, .vab-theme-green-white .vab-layout-horizontal .vab-side-bar .el-menu-item.is-active, .vab-theme-green-white .vab-layout-horizontal .comprehensive-bar-container .el-menu-item.is-active, .vab-theme-green-white .vab-layout-comprehensive .vab-side-bar .el-menu-item.is-active, .vab-theme-green-white .vab-layout-comprehensive .comprehensive-bar-container .el-menu-item.is-active, .vab-theme-green-white .vab-layout-common .vab-side-bar .el-menu-item.is-active, .vab-theme-green-white .vab-layout-common .comprehensive-bar-container .el-menu-item.is-active, .vab-theme-green-white .vab-layout-float .vab-side-bar .el-menu-item.is-active, .vab-theme-green-white .vab-layout-float .comprehensive-bar-container .el-menu-item.is-active{
+    color: rgb(255, 255, 255)!important;
+    background-color: rgb(38, 50, 56)!important
+}
+.vab-theme-green-white .vab-layout-vertical .el-menu .el-submenu__title, .vab-theme-green-white .vab-layout-horizontal .el-menu .el-submenu__title, .vab-theme-green-white .vab-layout-comprehensive .el-menu .el-submenu__title, .vab-theme-green-white .vab-layout-common .el-menu .el-submenu__title, .vab-theme-green-white .vab-layout-float .el-menu .el-submenu__title{
+    color: rgba(219,219,243,.95)!important;
+    background-color: rgb(38, 50, 56)!important;
+}
+.vab-theme-green-white .vab-layout-vertical .el-menu .el-menu-item, .vab-theme-green-white .vab-layout-horizontal .el-menu .el-menu-item, .vab-theme-green-white .vab-layout-comprehensive .el-menu .el-menu-item, .vab-theme-green-white .vab-layout-common .el-menu .el-menu-item, .vab-theme-green-white .vab-layout-float .el-menu .el-menu-item{
+    color: rgba(219,219,243,.95)!important;
+    background-color: rgb(38, 50, 56)!important;
+}
+.vab-theme-green-white .vab-layout-vertical .vab-side-bar .el-menu-item:hover, .vab-theme-green-white .vab-layout-vertical .comprehensive-bar-container .el-menu-item:hover, .vab-theme-green-white .vab-layout-horizontal .vab-side-bar .el-menu-item:hover, .vab-theme-green-white .vab-layout-horizontal .comprehensive-bar-container .el-menu-item:hover, .vab-theme-green-white .vab-layout-comprehensive .vab-side-bar .el-menu-item:hover, .vab-theme-green-white .vab-layout-comprehensive .comprehensive-bar-container .el-menu-item:hover, .vab-theme-green-white .vab-layout-common .vab-side-bar .el-menu-item:hover, .vab-theme-green-white .vab-layout-common .comprehensive-bar-container .el-menu-item:hover, .vab-theme-green-white .vab-layout-float .vab-side-bar .el-menu-item:hover, .vab-theme-green-white .vab-layout-float .comprehensive-bar-container .el-menu-item:hover{
+    background-color: rgb(38, 50, 56)!important;
+    color: rgba(219,219,243,.95)!important;
+}
+// 树形
+.dom-tree{
+    box-shadow: 1px 1px 5px 1px #ccc;
+}
+// 表格
+.vab-theme-green-white .el-table th.is-leaf{
+    background: rgb(242, 243, 245)!important;
+}
