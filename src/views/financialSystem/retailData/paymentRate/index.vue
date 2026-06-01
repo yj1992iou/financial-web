@@ -61,7 +61,7 @@
                         <el-button type="default" size="mini" @click="bbShow=false;">取消</el-button>
                     </div>
                 </div>
-            </bw-popup>
+            </bw-popup>git add .
         </div>
     </div>
 </template>
@@ -120,7 +120,6 @@ export default {
             this.zfhlShow = true
         },
         cellClick({row}){
-           
             this.addZfhl(row)
         },
         // 删除
