@@ -29,11 +29,11 @@
                                 <p>币种编码</p>
                                 <p>币种名称</p>
                             </el-option>
-                            <div style="max-height: 180px;overflow-y: auto;">
+                            <div style="height: 180px;overflow-y: auto;">
                                 <el-option v-for="item in filterList.departments" :label="item.text"
-                                :value="item.value" class="select-td">
-                                    <p>{{item.text}}</p>
+                                 :value="item.value" class="select-td">
                                     <p>{{item.value}}</p>
+                                    <p>{{item.text}}</p>
                                 </el-option>
                             </div>
                         </el-select>
@@ -61,7 +61,7 @@
                         <el-button type="default" size="mini" @click="bbShow=false;">取消</el-button>
                     </div>
                 </div>
-            </bw-popup>git add .
+            </bw-popup>
         </div>
     </div>
 </template>
