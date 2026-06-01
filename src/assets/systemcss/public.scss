@@ -376,7 +376,8 @@ $spacing-sizes: (
   position: relative;
   display: inline-block;
   height: 28px;
-  padding: 0 20px;
+  padding: 0 16px;
+  margin: 0 10px;
   text-align: center;
   cursor: pointer;
   border-radius: 4px;
@@ -384,7 +385,7 @@ $spacing-sizes: (
 .table-top-btn::before{
     position: absolute;
     width: 1px;
-    left: 0;
+    left: -10px;
     height: 16px;
     top: 50%;
     margin-top: -8px;
