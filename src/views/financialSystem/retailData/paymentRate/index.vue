@@ -18,7 +18,6 @@
                 <span class="table-top-btn" @click="evnableDisable('禁用')">禁用</span>
             </div>
             <pro-table :columns="tableList" :tableData="tableData" @selection-change="selectionChange" :onlySelect="false" ref="table" :ischeck="true" :isindex="false" :height="mainHeight - 170" @cellclick="cellClick">
-                
             </pro-table>
             <!-- 新增 -->
             <bw-popup :show.sync="zfhlShow" title="支付汇率" :width="30" :showBtn="false">
@@ -29,7 +28,7 @@
                                 <p>币种编码</p>
                                 <p>币种名称</p>
                             </el-option>
-                            <div style="height: 180px;overflow-y: auto;">
+                            <div style="height: 160px;overflow-y: auto;">
                                 <el-option v-for="item in filterList.departments" :label="item.text"
                                  :value="item.value" class="select-td">
                                     <p>{{item.value}}</p>

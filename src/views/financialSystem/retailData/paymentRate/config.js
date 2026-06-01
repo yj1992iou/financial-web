@@ -23,7 +23,5 @@ export const tableListBb = [
     { label: "币别编码", prop: "bbbm", type: "custom",width: 120,align: 'left' },
     { label: "币别名称", prop: "bbmc", type: "custom",width: 120,align: 'left' },
     { label: "折算方式", prop: "zsfs", type: "custom",width: 120,align: 'left' },
-
-    
 ]
 
